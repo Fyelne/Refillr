@@ -1,50 +1,72 @@
-# Stall Inventory
+# 🧴 Refillr
 
-## TODO
+> **Refillr** — track your inventory, visualize trends, and never run out again.
 
-- &check; Super Tag
-- UI
-  - &check; Montrer les produits
-    - &check; Dropdown avec + de modifs et tags
-  - &check; Ajouter les produits (Bouton coin bas droit [+])
-  - &check; Modifier les produits
-  - &check; Barre de navigation
-    - &check; Liste (TODO: Bug Tag list on start)
-      - &check; Trier alphabétiquement
-      - Avoir le scroll lettre
-    - Stock critique
-  - &check; Barre de recherche
-    - &check; Filtre de recherche
-    - Filtre + puissant
-  - Ajouter des actions swipe sur les listes ?
-  - Mixer Tag et Produit
-    - Colorer le texte en fonction du tag
-  - Isoler le select + add Tag
-- Settings
-  - Ajout par défaut (+1) &check;
-  - Couleurs ? &check;
-  - Actions swipe ?
-  - Couleur tag par défaut &check;
-  - Pattern de nom ?? flemme
-- Interface stats ?
-- Dashboard Stats
-  - Top Row: Key Numeric Metrics
-    - Total Products
-    - Products Low on Stock
-    - Refills This Month
-  - Middle Row: Primary Charts
-    - Stock Level Bar Graph
-    - Most Refilled Products
-    - Refill Frequency Line Chart
-  - Bottom Row: Detailed Insights
-    - Tag Hierarchy Sunburst Chart
-    - Detailed Product List with Stock Levels
-    - Refill Log Summary
-  - Others
-    - Stock Heatmap (Clickable for product details)
-    - Refill Trend Sparkline
-    - Tag Relationship Network Graph
-- Image ?
+Refillr is a modern **inventory and stock management app** built with Flutter.  
+It helps you keep track of your products, monitor stock levels, record refills, and visualize everything through a sleek, data-driven dashboard.
+
+---
+
+## ✨ Features
+
+- 📦 **Inventory Tracking** – Manage your products and their stock levels.  
+- 🔁 **Refill Logs** – Record and visualize refills over time.  
+- 🏷️ **Tag System** – Organize items with custom tags and tag hierarchies.  
+- 📊 **Statistics Dashboard** – Interactive charts for stock, trends, and tag relationships.  
+- ⚠️ **Low Stock Alerts** – Instantly spot what needs restocking.  
+- 💾 **Local Database** – Offline-first with SQLite integration.  
+
+---
+
+## 🧠 Tech Stack
+
+- **Flutter** – UI & cross-platform framework  
+- **Provider** – State management  
+- **Sqflite** – Local database for offline persistence  
+- **fl_chart** – Charts and data visualization  
+- **flutter_settings_screens** – User preferences and thresholds  
+
+---
+
+## 🧰 Structure Overview
+
+```md
+lib/
+├── core/
+│ └── utils/ # Utility classes (colors, helpers, etc.)
+├── data/
+│ ├── models/ # Product, Tag, and RefillLog models
+│ ├── providers/ # Database provider (SQLite)
+│ └── repositories/ # Data access logic
+├── features/
+│ ├── product/ # Product CRUD and UI
+│ ├── tag/ # Tag management
+│ └── stats/ # Dashboard, charts, analytics
+└── main.dart # Entry point
+```
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the repo
+
+```bash
+git clone https://github.com/<your-username>/refillr.git
+cd refillr
+```
+
+### 2. Get dependencies
+
+```bash
+flutter pub get
+```
+
+### 3. Run the app
+
+```bash
+flutter run
+```
 
 ## References
 
