@@ -1,0 +1,20 @@
+import 'package:flutter/material.dart';
+
+class ColorUtils {
+  static Color? colorFromString(String? colorString) {
+    if (colorString == null) {
+      return null;
+    }
+    if (colorString.startsWith('#')) {
+      colorString = colorString.substring(1);
+    }
+    if (colorString.length == 6) {
+      colorString = 'ff$colorString';
+    }
+    return Color(int.parse(colorString, radix: 16));
+  }
+
+  static String colorToString(Color color) {
+    return color.toARGB32().toRadixString(16);
+  }
+}
